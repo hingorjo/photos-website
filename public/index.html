@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Designs | Premium AI-Generated Shirt Designs</title>
+    <meta name="description" content="Download free, high-quality AI-generated shirt designs for your printing business. Premium 300 DPI designs, absolutely free.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Libraries -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">LUMINA<span>DESIGNS</span></a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#hero" class="active">Home</a>
+                <a href="#gallery">Designs</a>
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search designs...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-parallax" id="heroParallax">
+            <!-- Floating thumbnails will be injected via JS or hardcoded -->
+            <div class="floating-item item-1"></div>
+            <div class="floating-item item-2"></div>
+            <div class="floating-item item-3"></div>
+            <div class="floating-item item-4"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 data-aos="fade-up" data-aos-delay="100">Premium Shirt Designs, <br><span>Absolutely Free</span></h1>
+            <p data-aos="fade-up" data-aos-delay="200">Download AI-generated designs for your t-shirt printing business. Print-ready 300 DPI quality.</p>
+            <div class="hero-btns" data-aos="fade-up" data-aos-delay="300">
+                <a href="#gallery" class="btn btn-primary">Browse Designs <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>Scroll Down</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3 class="counter" data-target="500">0</h3>
+                    <p>Premium Designs</p>
+                </div>
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-icon"><i class="fas fa-cloud-download-alt"></i></div>
+                    <h3 class="counter" data-target="10000">0</h3>
+                    <p>Total Downloads</p>
+                </div>
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3 class="counter" data-target="100">0</h3>
+                    <p>100% Free Forever</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Explore Collection</h2>
+                <p>Discover unique AI-generated designs across various categories.</p>
+            </div>
+
+            <div class="gallery-container">
+                <!-- Sidebar Filters -->
+                <aside class="sidebar" data-aos="fade-right">
+                    <h3>Categories</h3>
+                    <ul class="filter-list">
+                        <li class="active" data-filter="all">All Designs</li>
+                        <li data-filter="vintage">Vintage</li>
+                        <li data-filter="minimalist">Minimalist</li>
+                        <li data-filter="funny">Funny</li>
+                        <li data-filter="abstract">Abstract</li>
+                        <li data-filter="typography">Typography</li>
+                        <li data-filter="nature">Nature</li>
+                        <li data-filter="geometric">Geometric</li>
+                    </ul>
+                    <button class="clear-filters" id="clearFilters">Clear All Filters</button>
+                </aside>
+
+                <!-- Main Gallery -->
+                <main class="gallery-main">
+                    <div class="gallery-grid" id="galleryGrid">
+                        <!-- Skeleton loading items -->
+                        <div class="skeleton-card"></div>
+                        <div class="skeleton-card"></div>
+                        <div class="skeleton-card"></div>
+                        <div class="skeleton-card"></div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Why Choose Lumina?</h2>
+                <p>Experience the future of design with our AI-powered platform.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                    <h3>High Quality</h3>
+                    <p>Every design is generated in high resolution, perfect for 300 DPI professional printing.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon"><i class="fas fa-gift"></i></div>
+                    <h3>Free Forever</h3>
+                    <p>No subscriptions, no hidden fees. All designs are free for personal and commercial use.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon"><i class="fas fa-robot"></i></div>
+                    <h3>AI-Generated</h3>
+                    <p>Unique, one-of-a-kind designs created by cutting-edge artificial intelligence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>How It Works</h2>
+                <p>Simple steps to get your next trending t-shirt design.</p>
+            </div>
+            <div class="steps-container">
+                <div class="step" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-num">1</div>
+                    <div class="step-icon"><i class="fas fa-search-plus"></i></div>
+                    <h3>Browse Designs</h3>
+                    <p>Search through our massive library of AI designs.</p>
+                </div>
+                <div class="step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-num">2</div>
+                    <div class="step-icon"><i class="fas fa-file-download"></i></div>
+                    <h3>One-Click Download</h3>
+                    <p>Download the high-res file instantly to your device.</p>
+                </div>
+                <div class="step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-num">3</div>
+                    <div class="step-icon"><i class="fas fa-print"></i></div>
+                    <h3>Print & Sell</h3>
+                    <p>Upload to your favorite print-on-demand platform.</p>
+                </div>
+                <div class="steps-connector"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col col-main">
+                    <a href="#" class="logo">LUMINA<span>DESIGNS</span></a>
+                    <p>Standardizing the future of free design assets. Empowering creators with AI-generated visuals for the modern printing industry.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#gallery">Designs</a></li>
+                        <li><a href="#features">About Us</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Vintage Designs</a></li>
+                        <li><a href="#">Minimalist Art</a></li>
+                        <li><a href="#">Abstract Concepts</a></li>
+                        <li><a href="#">Typography</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to get new designs in your inbox.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lumina Designs. All rights reserved. Powered by AI.</p>
+                <button id="backToTop" title="Back to Top"><i class="fas fa-chevron-up"></i></button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Lightbox -->
+    <div class="modal" id="designModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <div class="modal-img-container">
+                    <img src="" alt="Design Preview" id="modalImg">
+                </div>
+                <div class="modal-info">
+                    <h3 id="modalTitle">Design Title</h3>
+                    <p id="modalCategory">Category</p>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary btn-glow" id="modalDownloadBtn">Download HD <i class="fas fa-download"></i></button>
+                    </div>
+                    <div class="modal-nav">
+                        <button id="prevBtn"><i class="fas fa-chevron-left"></i> Previous</button>
+                        <button id="nextBtn">Next <i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span>Design downloaded successfully!</span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
