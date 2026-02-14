@@ -91,11 +91,14 @@ app.get('/api/designs', (req, res) => {
 });
 
 app.post('/api/upload', authenticate, upload.array('files'), (req, res) => {
-    const { category, tags } = req.body;
+    const { category, tags, titles } = req.body;
     const stmt = db.prepare('INSERT INTO designs (title, category, filename, tags) VALUES (?, ?, ?, ?)');
 
-    const results = req.files.map(file => {
-        const title = file.originalname.split('.')[0].replace(/[-_]/g, ' ');
+    // Normalize titles to array
+    const titleList = Array.isArray(titles) ? titles : [titles];
+
+    const results = req.files.map((file, index) => {
+        const title = titleList[index] || file.originalname.split('.')[0].replace(/[-_]/g, ' ');
         const info = stmt.run(title, category || 'General', file.filename, tags || '');
         return { id: info.lastInsertRowid, title, filename: file.filename };
     });
